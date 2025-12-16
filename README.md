@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Satyam Kumar Jha  <br>Frontend Developer | UI/UX Enthusiast | BCA Student  <br><br>I’m a passionate frontend developer who loves turning ideas into clean, interactive, and user-friendly digital experiences.  <br>I specialize in creating responsive websites, smooth interfaces, and modern designs that focus on usability and performance.<br><br>I’m currently building **RedWork**, a service-based platform to help students and small businesses with web solutions, UI/UX, and project development.  <br>I believe in consistency, self-learning, and building real-world projects that actually solve problems.
+Hi, I'm Satyam Kumar Jha  <br>Frontend Developer | UI/UX Enthusiast |   <br><br>I’m a passionate frontend developer who loves turning ideas into clean, interactive, and user-friendly digital experiences.  <br>I specialize in creating responsive websites, smooth interfaces, and modern designs that focus on usability and performance.<br><br>I’m currently building **RedWork**, a service-based platform to help students and small businesses with web solutions, UI/UX, and project development.  <br>I believe in consistency, self-learning, and building real-world projects that actually solve problems.
 
 
 ## 🌐 Socials:
